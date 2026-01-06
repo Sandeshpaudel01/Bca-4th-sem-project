@@ -95,9 +95,9 @@ CREATE TABLE `tbl_client` (
 --
 
 INSERT INTO `tbl_client` (`id`, `fname`, `lname`, `sex`, `address`, `email`, `phone`, `user`, `password`, `ban`) VALUES
-(32, 'Thuong', 'Nguyen', 2, 'KTX KHU A', '2052000@gm.uit.edu.vn', '0342888525', 'nhatthuong1234', '123', 0),
-(39, 'Thuong', 'Nguyen', 1, '1', '2002@gmail.com', '0342888525', 'adminthuong', '123123', 1),
-(40, 'Thuong', 'Nguyen', 2, '1', '2002@gmail.com', '+84342888525', 'adminthuong42342', '123123', 1);
+(32, 'Sandesh', 'Paudel', 2, 'KTX KHU A', '2052000@gm.uit.edu.vn', '0342888525', 'sandesh1234', '123', 0),
+(39, 'Sunil', 'Paudel', 1, '1', '2002@gmail.com', '0342888525', 'adminsunil', '123123', 1),
+(40, 'Samrat', 'Paudel', 2, '1', '2002@gmail.com', '+84342888525', 'adminsamrat42342', '123123', 1);
 
 -- --------------------------------------------------------
 
